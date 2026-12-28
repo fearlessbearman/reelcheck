@@ -1,0 +1,56 @@
+{
+  "about": "Short animated story, 8 to 27 seconds",
+  "based_on": "Ten widely watched animated Shorts, measured in December 2026. Half of them sat above 8.4 for movement and 98% for active seconds.",
+  "rules": [
+    {
+      "measure": "first_second",
+      "min": 3,
+      "name": "Moving in the first second",
+      "fix": "start mid-action, with the problem already happening in frame 1"
+    },
+    {
+      "measure": "active_seconds",
+      "min": 80,
+      "name": "Something happens every second",
+      "fix": "add a reaction, a camera move or a new beat in the slow seconds"
+    },
+    {
+      "measure": "dead_screen",
+      "max": 30,
+      "name": "Whole picture used",
+      "fix": "let the background, light or weather take part"
+    },
+    {
+      "measure": "colour_shifts",
+      "min": 1,
+      "name": "Mood changes",
+      "fix": "change the light or colour when the story turns"
+    },
+    {
+      "measure": "longest_freeze",
+      "max": 2,
+      "name": "No long freeze",
+      "fix": "keep something small moving, or cut sooner"
+    },
+    {
+      "measure": "length",
+      "min": 8,
+      "max": 27,
+      "name": "Right length",
+      "fix": "cut anything that isn't hook, build, climax or payoff"
+    },
+    {
+      "measure": "sound_start",
+      "min": 0.05,
+      "name": "Sound from the start",
+      "fix": "begin the music or an effect at 0:00"
+    },
+    {
+      "measure": "loudness",
+      "min": -16,
+      "max": -12,
+      "name": "Loudness near -14 LUFS",
+      "fix": "normalise the sound"
+    }
+  ]
+}

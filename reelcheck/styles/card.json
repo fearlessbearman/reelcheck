@@ -1,0 +1,38 @@
+{
+  "about": "Quiet 'send this to someone' card",
+  "based_on": "The strongest quiet cards measured in December 2026 moved very little, so the movement rules are looser.",
+  "rules": [
+    {
+      "measure": "first_second",
+      "min": 1.5,
+      "name": "Moving in the first second",
+      "fix": "add one small movement right away"
+    },
+    {
+      "measure": "longest_freeze",
+      "max": 2.5,
+      "name": "No long freeze",
+      "fix": "keep something small moving, or cut sooner"
+    },
+    {
+      "measure": "length",
+      "min": 8,
+      "max": 27,
+      "name": "Right length",
+      "fix": "make it long enough to read once and no longer"
+    },
+    {
+      "measure": "sound_start",
+      "min": 0.05,
+      "name": "Sound from the start",
+      "fix": "begin the music or an effect at 0:00"
+    },
+    {
+      "measure": "loudness",
+      "min": -16,
+      "max": -12,
+      "name": "Loudness near -14 LUFS",
+      "fix": "normalise the sound"
+    }
+  ]
+}
