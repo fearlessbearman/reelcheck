@@ -20,7 +20,7 @@ It runs on your own computer. Nothing is uploaded and there is no account or API
 
 ## Install
 
-You need Python 3.9 or newer and [ffmpeg](https://ffmpeg.org/download.html).
+You need Python 3.11 or newer and [ffmpeg](https://ffmpeg.org/download.html).
 
 ```
 pip install git+https://github.com/fearlessbearman/reelcheck
